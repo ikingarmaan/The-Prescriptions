@@ -112,6 +112,7 @@ import { article110 } from './articles/article110';
 import { article111 } from './articles/article111';
 import { article112 } from './articles/article112';
 import { article113 } from './articles/article113';
+import { article114 } from './articles/article114';
 
 export const ALL_ARTICLES: BlogArticle[] = [
   article01,
@@ -227,6 +228,7 @@ export const ALL_ARTICLES: BlogArticle[] = [
   article111,
   article112,
   article113,
+  article114,
 ];
 
 export interface CategoryFilterItem {
